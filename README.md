@@ -5,33 +5,36 @@ A Powershell script I made that gets browser and wifi passwords and usernames wi
 
 Replace the
 ```DISCORD_WEB_HOOK_HERE```
-with your own discord webhook
+with your own Discord Webhook
 
 ## How It Works
 
-Enters the 
-removes the /temp folder if already there.
-makes the /temp folder and cd's into it.
-invokes a web request to my github repo.
-### https://github.com/inteli73/w/raw/refs/heads/main/WebBrowserPassView.exe
-(check out that github repo for more info)
+Enters the root of the targets ```C:\```
 
-downloads it as "w.exe".
-runs it with "./w.exe /stext pass.txt".
-waits 3 seconds and uses curl to send to your discord webhook.
-# CONFIGURE IT FOR YOUR OWN DISCORD WEBHOOK
-# THERE IS TWO "DISCORD_WEB_HOOK_HERE" THAT YOU NEED TO REPLACE!!
+Removes the ```/temp``` folder if already there.
+
+Creates the ```/temp``` folder and CD's into it.
+Invokes a web request to my Github repo,
+### https://github.com/inteli73/w/raw/refs/heads/main/WebBrowserPassView.exe
+(Check out that Github repo for more info)
+
+Downloads it as ```w.exe```
+
+Runs it with ```./w.exe /stext pass.txt```
+
+Waits 3 seconds and uses ```curl.exe``` to send to your Discord Webhook.
+
 uses "netsh wlan show profiles blah blah blah for network creds.
 then uses your discord webhook again.
 cd's out of /temp and deletes it.
 removes the run menu history and exits.
-all in a matter of seconds.
+All in a matter of seconds :3
 
 
 # ISSUES
-you may need to turn off real time protection before you run, or you run the "powershell_script_defender_bypass.txt" (you will need to run as admin).
+You may need to turn off real time protection before you run, or you run the "powershell_script_defender_bypass.txt" (you will need to run as admin).
 if you want to a kind of web shortcut i recommend using an unlisted pastebin file.
 
 # PURPOSES
-this is only educational and informational purposes!!!
-i am not responsible for any harm that this script causes!!!
+This is only educational and informational purposes!
+I am not responsible for any harm that this script causes!
