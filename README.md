@@ -3,7 +3,7 @@ a powershell script i made that gets browser and wifi passwords and usernames ba
 
 # SETUP
 
-replace the "DISCORD_WEB_HOOK_HERE" with your own discord webhook
+replace the '''DISCORD_WEB_HOOK_HERE''' with your own discord webhook
 
 # HOW IT WORKS
 
