@@ -15,7 +15,7 @@ makes the /temp folder and cd's into it.
 invokes a web request to my github repo.
 ### https://github.com/inteli73/w/raw/refs/heads/main/WebBrowserPassView.exe
 (check out that github repo for more info)
-```
+
 downloads it as "w.exe".
 runs it with "./w.exe /stext pass.txt".
 waits 3 seconds and uses curl to send to your discord webhook.
