@@ -1,20 +1,21 @@
 # Powershell Credential Stealer
-a powershell script i made that gets browser and wifi passwords and usernames basically
+A Powershell script I made that gets browser and wifi passwords and usernames within mere seconds.
 
-# SETUP
+## Setup
 
-replace the
+Replace the
 ```DISCORD_WEB_HOOK_HERE```
 with your own discord webhook
 
-# HOW IT WORKS
+## How It Works
 
-first it goes to the root of your C: drive.
+Enters the 
 removes the /temp folder if already there.
 makes the /temp folder and cd's into it.
 invokes a web request to my github repo.
-# https://github.com/inteli73/w/raw/refs/heads/main/WebBrowserPassView.exe
+### https://github.com/inteli73/w/raw/refs/heads/main/WebBrowserPassView.exe
 (check out that github repo for more info)
+```
 downloads it as "w.exe".
 runs it with "./w.exe /stext pass.txt".
 waits 3 seconds and uses curl to send to your discord webhook.
