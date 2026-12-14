@@ -16,7 +16,7 @@ Removes the ```/temp``` folder if already there.
 Creates the ```/temp``` folder and CD's into it.
 Invokes a web request to my Github repo,
 ### https://github.com/inteli73/w/raw/refs/heads/main/WebBrowserPassView.exe
-(Check out that Github repo for more info)
+### (Check out that Github repo for more info)
 
 Downloads it as ```w.exe```
 
