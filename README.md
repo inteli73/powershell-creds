@@ -24,16 +24,18 @@ Runs it with ```./w.exe /stext pass.txt```
 
 Waits 3 seconds and uses ```curl.exe``` to send to your Discord Webhook.
 
-uses "netsh wlan show profiles blah blah blah for network creds.
-then uses your discord webhook again.
-cd's out of /temp and deletes it.
-removes the run menu history and exits.
+Uses ```netsh wlan``` show profiles blah blah blah for network creds.
+
+Then uses your Discord Webhook again.
+
+CD's out of ```/temp``` and deletes it.
+Removes the run menu history and exits.
 All in a matter of seconds :3
 
 
 # ISSUES
-You may need to turn off real time protection before you run, or you run the "powershell_script_defender_bypass.txt" (you will need to run as admin).
-if you want to a kind of web shortcut i recommend using an unlisted pastebin file.
+```https://github.com/inteli73/powershell-creds/blob/main/powershell_script_defender_bypass.txt``` Does not work! Open ```Windows Security``` >>> ```Virus & threat protection``` >>> ```Virus & threat protection settings``` >>> And turn off ```Real-time protection``` For it to actually run!
+if you want to a kind of web shortcut i recommend using an unlisted Pastebin file.
 
 # PURPOSES
 This is only educational and informational purposes!
